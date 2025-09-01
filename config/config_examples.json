@@ -1,0 +1,152 @@
+// config/settings.json - Configuration globale
+{
+  "debug": false,
+  "battle": {
+    "healthBar": {
+      "char": "█",
+      "parts": 10
+    },
+    "scriptsDir": "./scripts",
+    "cacheDir": "./cache"
+  },
+  "timing": {
+    "baseDelay": 30000,
+    "randomVariance": 5000,
+    "nightMode": true
+  },
+  "safety": {
+    "maxFailuresBeforeBreak": 5,
+    "breakDuration": 300000,
+    "captchaTimeout": 1800000
+  },
+  "features": {
+    "autoShop": true,
+    "autoHeal": true,
+    "smartTiming": true
+  }
+}
+
+// config/accounts/account1.json - Configuration de compte exemple
+{
+  "token": "YOUR_DISCORD_TOKEN_HERE",
+  "channels": [
+    "123456789012345678",
+    "876543210987654321"
+  ],
+  "mode": {
+    "mode": "npc",
+    "ids": [],
+    "npcLeague": false,
+    "randomId": false
+  },
+  "autoSwitch": {
+    "_on": true,
+    "failureThreshold": 5,
+    "timeInterval": 3600000
+  },
+  "autoForfeit": {
+    "_on": true,
+    "health": 20,
+    "healthPercentage": 20
+  },
+  "hunting": {
+    "enabled": true,
+    "useItems": false,
+    "preferredAreas": [],
+    "stopOnShiny": false
+  },
+  "fishing": {
+    "enabled": true,
+    "autoUpgradeRod": true,
+    "useLures": false,
+    "preferredSpots": []
+  },
+  "eggs": {
+    "enabled": true,
+    "autoIncubate": true,
+    "maxIncubators": 3,
+    "preferredIncubator": "normal",
+    "autoHatch": true,
+    "notifyOnHatch": true
+  },
+  "shopping": {
+    "autoBuyPokeballs": true,
+    "pokeballThreshold": 10,
+    "maxSpendPerSession": 1000,
+    "priorityItems": ["pokeball", "greatball", "incubator"]
+  },
+  "safety": {
+    "maxOperationTime": 480,
+    "pauseBetweenSessions": 60,
+    "emergencyStopHealth": 5
+  },
+  "notifications": {
+    "shinyPokemon": true,
+    "errors": true,
+    "lowHealth": true,
+    "captcha": true,
+    "eggHatch": true
+  }
+}
+
+// config/accounts/account2.json - Configuration PvP exemple
+{
+  "token": "SECOND_ACCOUNT_TOKEN_HERE",
+  "channels": [
+    "111222333444555666"
+  ],
+  "mode": {
+    "mode": "pvp",
+    "ids": ["456789123456789123", "789123456789123456"],
+    "npcLeague": false,
+    "randomId": true
+  },
+  "autoSwitch": {
+    "_on": true,
+    "failureThreshold": 3,
+    "timeInterval": 1800000
+  },
+  "autoForfeit": {
+    "_on": true,
+    "health": 30,
+    "healthPercentage": 25
+  },
+  "hunting": {
+    "enabled": false,
+    "useItems": false,
+    "preferredAreas": [],
+    "stopOnShiny": true
+  },
+  "fishing": {
+    "enabled": false,
+    "autoUpgradeRod": true,
+    "useLures": false,
+    "preferredSpots": []
+  },
+  "eggs": {
+    "enabled": true,
+    "autoIncubate": true,
+    "maxIncubators": 5,
+    "preferredIncubator": "super",
+    "autoHatch": true,
+    "notifyOnHatch": true
+  },
+  "shopping": {
+    "autoBuyPokeballs": false,
+    "pokeballThreshold": 5,
+    "maxSpendPerSession": 500,
+    "priorityItems": ["ultraball", "masterball", "superincubator"]
+  },
+  "safety": {
+    "maxOperationTime": 360,
+    "pauseBetweenSessions": 120,
+    "emergencyStopHealth": 10
+  },
+  "notifications": {
+    "shinyPokemon": true,
+    "errors": true,
+    "lowHealth": false,
+    "captcha": true,
+    "eggHatch": true
+  }
+}
